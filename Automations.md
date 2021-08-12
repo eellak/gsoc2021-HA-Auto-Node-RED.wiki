@@ -76,7 +76,7 @@ Actions are essentially messages to actuators in your HA-Auto setup such as air 
 Each action takes a single line and follows the following format:
 
 ```yaml
-entity_name.attribute_name: object
+- entity_name.attribute_name: object
 ```
 
 Where object can be a string, number, boolean (true/false), list or dictionary. Actions must be separated by a comma
@@ -84,7 +84,7 @@ and a change of line (newline).
 
 ### Examples:
 ```yaml
-aircondition.temperature: 25,
-aircondition.mode: "cool",
-aircondition.on: true
+- aircondition.temperature: 25,
+- aircondition.mode: "cool",
+- aircondition.on: true
 ```
